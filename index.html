@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="quiz-card" aria-live="polite">
+        <div class="header">
+          <p class="eyebrow">Quick Challenge</p>
+          <h1>JavaScript Quiz</h1>
+          <p class="subtitle">Test your knowledge one question at a time.</p>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+          </div>
+          <span id="progressText">Question 1 of 5</span>
+        </div>
+
+        <div id="quizBox">
+          <h2 id="question">Loading...</h2>
+          <div id="options" class="options"></div>
+          <button id="nextBtn" class="btn hidden">Next Question</button>
+        </div>
+
+        <div id="resultBox" class="result hidden">
+          <h2>Quiz Complete!</h2>
+          <p id="scoreText"></p>
+          <button id="restartBtn" class="btn">Play Again</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
